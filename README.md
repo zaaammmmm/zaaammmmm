@@ -1,3 +1,5 @@
+👋 Halo, I'm Ahmad Zamroni Trikarta
+
 <div align="center">
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D68F&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Developer+%F0%9F%9A%80;Informatics+Engineering%2C+Solidarity+Forever!;Always+Learning+Something+New+%F0%9F%92%BB;Building+Ideas+Into+Reality" alt="Typing Animation" />
@@ -12,23 +14,27 @@
 
 🧭 About Me
 
-Hey! I'm Ahmad Zamroni Trikarta, a Full-Stack Developer based in Yogyakarta, Indonesia 🇮🇩.
+<div align="center">
 
-I'm passionate about building digital products that combine thoughtful design, solid engineering, and meaningful functionality.
+Turning Ideas Into Meaningful Digital Experiences.
 
-My interests revolve around:
+I'm Ahmad Zamroni Trikarta, a developer based in Yogyakarta, Indonesia 🇮🇩.
 
-🌐 Web Development — Crafting responsive, intuitive, and user-focused applications.
+I enjoy exploring technology, solving problems, and building digital products that combine thoughtful design with practical engineering.
 
-🏗️ System Design — Designing scalable architectures and reliable software systems.
+<br/>
 
-⚙️ Software Engineering — Writing clean, maintainable code and solving real-world problems.
+<table>   <tr>     <td align="center" width="50%">       <h3>🌐</h3>       <b>Web Development</b>       <br/>       <sub>Building modern and responsive web experiences.</sub>     </td>     <td align="center" width="50%">       <h3>🏗️</h3>       <b>System Design</b>       <br/>       <sub>Designing efficient, maintainable, and scalable systems.</sub>     </td>   </tr>   <tr>     <td align="center" width="50%">       <h3>⚙️</h3>       <b>Software Engineering</b>       <br/>       <sub>Turning complex problems into practical solutions.</sub>     </td>     <td align="center" width="50%">       <h3>💡</h3>       <b>Continuous Learning</b>       <br/>       <sub>Exploring new technologies and improving every day.</sub>     </td>   </tr> </table>
 
-💡 Continuous Learning — Exploring emerging technologies and turning ideas into practical solutions.
+<br/>
 
-I believe great software is more than just code. It's about understanding problems, creating thoughtful solutions, and continuously evolving through curiosity and experimentation.
+Driven by curiosity. Focused on growth. Passionate about building.
 
-💬 "Apapun masalahmu, hempaskan sajadahmu."
+<br/>
+
+"Apapun masalahmu, hempaskan sajadahmu."
+
+</div>
 
 🧰 Tech Stack & Tools
 
@@ -64,7 +70,9 @@ I believe great software is more than just code. It's about understanding proble
 
 <div align="center">
 
-<a href="https://gitshine.com/stats/zaaammmmm"> <img src="https://gitshine.com/card/zaaammmmm?theme=night" width="100%" alt="Ahmad's GitHub Statistics" /> </a>
+  <a href="https://gitshine.com/stats/zaaammmmm">
+    <img src="https://gitshine.com/card/zaaammmmm?theme=night" width="100%" alt="Ahmad's GitHub Statistics" />
+  </a>
 
 </div>
 
@@ -80,7 +88,9 @@ I believe great software is more than just code. It's about understanding proble
 
 <div align="center">
 
-I'm always excited to connect with new people, exchange ideas, collaborate on projects, and explore opportunities together.
+Let's Connect & Collaborate.
+
+Always open to meeting new people, exchanging ideas, and creating something meaningful together.
 
 <br/>
 
@@ -88,30 +98,30 @@ I'm always excited to connect with new people, exchange ideas, collaborate on pr
 
 <br/><br/>
 
-<!-- PERSONAL WEBSITE / PORTFOLIO -->
+<!-- Replace with your actual personal website -->
 
-<a href="https://github.com/zaaammmmm"> <img src="https://img.shields.io/badge/Explore%20My%20Work-00D68F?style=for-the-badge&logo=github&logoColor=white" alt="Explore My Work" /> </a> <a href="mailto:ahmadtrikarta5@gmail.com"> <img src="https://img.shields.io/badge/Let's%20Talk-0D1117?style=for-the-badge&logo=gmail&logoColor=00D68F" alt="Let's Talk" /> </a>
+<a href="https://your-domain.com"> <img src="https://img.shields.io/badge/EXPLORE%20MY%20WEBSITE-00D68F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website" /> </a>
 
 </div>
 
 <div align="center">
 
-⚡ Turning Ideas Into Reality.
+⚡ Build. Learn. Innovate. Repeat.
 
-Curiosity drives innovation. Consistency builds mastery.
+<sub>Turning curiosity into code, and ideas into impact.</sub>
 
-<br/>
+<br/><br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
 <br/>
 
-Thanks for stopping by! 👋
+Thanks for stopping by!
 
-<sub>Built with curiosity, crafted with passion, and powered by ☕</sub>
+<sub>Made with passion, curiosity, and a lot of ☕</sub>
 
 <br/>
 
-<sub>© Ahmad Zamroni Trikarta · Always learning, always building.</sub>
+<sub>© Ahmad Zamroni Trikarta · Keep creating, keep growing.</sub>
 
 </div>
