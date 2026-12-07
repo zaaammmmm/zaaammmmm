@@ -84,21 +84,6 @@ I enjoy transforming ideas into elegant, efficient, and scalable web application
 
 ---
 
-<table align="center" style="width: 100%; border: none;">
-  <tr>
-    <td style="width: 50%; text-align: center; border: none;">
-      <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=zaaammmmm&theme=dark&hide_border=true&no-bg=true&no-frame=true&langs_count=10" alt="Top Languages" />
-    </td>
-    <td style="width: 50%; text-align: center; border: none;">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaaammmmm&theme=dark&hide_border=true" alt="GitHub Streak" title="🔥 Get streak stats for your profile at git.io/streak-stats" />
-      <br/><br/> <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=zaaammmmm&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&no-bg=true&no-frame=true" alt="GitHub Stats" />
-    </td>
-  </tr>
-</table>
-
----
-
-
 <!-- GITHUB CONTRIBUTION & ACTIVITY -->
 <p align="center">
   <a href="https://gitshine.com/stats/zaaammmmm">
