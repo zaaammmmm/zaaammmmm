@@ -1,5 +1,3 @@
-👋 Halo, I'm Ahmad Zamroni Trikarta
-
 <div align="center">
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D68F&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Developer+%F0%9F%9A%80;Informatics+Engineering%2C+Solidarity+Forever!;Always+Learning+Something+New+%F0%9F%92%BB;Building+Ideas+Into+Reality" alt="Typing Animation" />
@@ -14,19 +12,21 @@
 
 🧭 About Me
 
-Hi! I'm Ahmad Zamroni Trikarta, a developer based in Yogyakarta, Indonesia 🇮🇩.
+Hey! I'm Ahmad Zamroni Trikarta, a Full-Stack Developer based in Yogyakarta, Indonesia 🇮🇩.
 
-Currently passionate about:
+I'm passionate about building digital products that combine thoughtful design, solid engineering, and meaningful functionality.
 
-🌐 Web Development
+My interests revolve around:
 
-🏗️ System Design
+🌐 Web Development — Crafting responsive, intuitive, and user-focused applications.
 
-⚙️ Software Engineering
+🏗️ System Design — Designing scalable architectures and reliable software systems.
 
-💡 Building elegant, efficient, and scalable applications
+⚙️ Software Engineering — Writing clean, maintainable code and solving real-world problems.
 
-I enjoy transforming ideas into meaningful digital experiences, exploring new technologies, and continuously improving my engineering skills.
+💡 Continuous Learning — Exploring emerging technologies and turning ideas into practical solutions.
+
+I believe great software is more than just code. It's about understanding problems, creating thoughtful solutions, and continuously evolving through curiosity and experimentation.
 
 💬 "Apapun masalahmu, hempaskan sajadahmu."
 
@@ -88,22 +88,30 @@ I'm always excited to connect with new people, exchange ideas, collaborate on pr
 
 <br/><br/>
 
-<!-- Replace with your actual personal website -->
+<!-- PERSONAL WEBSITE / PORTFOLIO -->
 
-<a href="https://your-domain.com">
-  <img src="https://img.shields.io/badge/Website-00ADEF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-</a>
+<a href="https://github.com/zaaammmmm"> <img src="https://img.shields.io/badge/Explore%20My%20Work-00D68F?style=for-the-badge&logo=github&logoColor=white" alt="Explore My Work" /> </a> <a href="mailto:ahmadtrikarta5@gmail.com"> <img src="https://img.shields.io/badge/Let's%20Talk-0D1117?style=for-the-badge&logo=gmail&logoColor=00D68F" alt="Let's Talk" /> </a>
 
 </div>
 
 <div align="center">
 
-⚡ Build. Learn. Innovate. Repeat.
+⚡ Turning Ideas Into Reality.
+
+Curiosity drives innovation. Consistency builds mastery.
+
+<br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
-Thanks for visiting my profile!
+<br/>
 
-<sub>Made with passion, curiosity, and a lot of ☕</sub>
+Thanks for stopping by! 👋
+
+<sub>Built with curiosity, crafted with passion, and powered by ☕</sub>
+
+<br/>
+
+<sub>© Ahmad Zamroni Trikarta · Always learning, always building.</sub>
 
 </div>
