@@ -98,11 +98,18 @@ I enjoy transforming ideas into elegant, efficient, and scalable web application
 
 ---
 
+
+<!-- GITHUB CONTRIBUTION & ACTIVITY -->
 <p align="center">
-  <a href="https://github.com/zaaammmmm/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=zaaammmmm&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true&no-bg=true&no-frame=true" alt="zaaammmmm's Activity Graph" />
+  <a href="https://gitshine.com/stats/zaaammmmm">
+    <img
+      src="https://gitshine.com/card/zaaammmmm?theme=dark"
+      alt="GitHub Contribution and Activity Stats"
+      width="100%"
+    />
   </a>
 </p>
+
 
 <!-- CLOSING GIF -->
 <p align="center">
