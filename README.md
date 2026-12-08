@@ -1,5 +1,3 @@
-👋 Halo, I'm Ahmad Zamroni Trikarta
-
 <div align="center">
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D68F&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Developer+%F0%9F%9A%80;Informatics+Engineering%2C+Solidarity+Forever!;Always+Learning+Something+New+%F0%9F%92%BB;Building+Ideas+Into+Reality" alt="Typing Animation" />
@@ -14,7 +12,7 @@
 
 🧭 About Me
 
-<div align="center">
+<div>
 
 Turning Ideas Into Meaningful Digital Experiences.
 
@@ -24,6 +22,10 @@ I enjoy exploring technology, solving problems, and building digital products th
 
 <br/>
 
+</div>
+
+<div align="center"">
+
 <table>   <tr>     <td align="center" width="50%">       <h3>🌐</h3>       <b>Web Development</b>       <br/>       <sub>Building modern and responsive web experiences.</sub>     </td>     <td align="center" width="50%">       <h3>🏗️</h3>       <b>System Design</b>       <br/>       <sub>Designing efficient, maintainable, and scalable systems.</sub>     </td>   </tr>   <tr>     <td align="center" width="50%">       <h3>⚙️</h3>       <b>Software Engineering</b>       <br/>       <sub>Turning complex problems into practical solutions.</sub>     </td>     <td align="center" width="50%">       <h3>💡</h3>       <b>Continuous Learning</b>       <br/>       <sub>Exploring new technologies and improving every day.</sub>     </td>   </tr> </table>
 
 <br/>
@@ -31,8 +33,6 @@ I enjoy exploring technology, solving problems, and building digital products th
 Driven by curiosity. Focused on growth. Passionate about building.
 
 <br/>
-
-"Apapun masalahmu, hempaskan sajadahmu."
 
 </div>
 
@@ -54,8 +54,6 @@ Driven by curiosity. Focused on growth. Passionate about building.
 
 </div>
 
-🧊 GitHub 3D Contribution
-
 <div align="center">
 
   <a href="https://gitshine.com/stats/zaaammmmm">
@@ -76,13 +74,6 @@ Driven by curiosity. Focused on growth. Passionate about building.
 
 </div>
 
-🐍 Contribution Journey
-
-<div align="center">
-
-<a href="https://gitshine.com/stats/zaaammmmm"> <img src="https://gitshine.com/card/zaaammmmm?layout=snake&theme=night" width="100%" alt="GitHub Contribution Snake Animation" /> </a>
-
-</div>
 
 🌐 Connect With Me
 
@@ -108,20 +99,8 @@ Always open to meeting new people, exchanging ideas, and creating something mean
 
 ⚡ Build. Learn. Innovate. Repeat.
 
-<sub>Turning curiosity into code, and ideas into impact.</sub>
+<sub>© Ahmad Zamroni Trikarta · Keep creating, keep growing.</sub>
 
 <br/><br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
-
-<br/>
-
-Thanks for stopping by!
-
-<sub>Made with passion, curiosity, and a lot of ☕</sub>
-
-<br/>
-
-<sub>© Ahmad Zamroni Trikarta · Keep creating, keep growing.</sub>
-
-</div>
