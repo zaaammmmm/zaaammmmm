@@ -1,106 +1,116 @@
-<div align="center">
+<!-- PROFIL README UNTUK: zaaammmmm -->
+<h1 align="center">👋 Halo bang, I'm <span style="color:#00ADEF;">Ahmad Zamroni Trikarta</span></h1>
+<h3 align="center">🚀 Full-Stack Developer. | 💡 Passionate About Web Innovation.</h3>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D68F&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Developer+%F0%9F%9A%80;Informatics+Engineering%2C+Solidarity+Forever!;Always+Learning+Something+New+%F0%9F%92%BB;Building+Ideas+Into+Reality" alt="Typing Animation" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00ADEF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Informatic+Engineering,+Solidarity+Forever!!🔥;Always+learning+new+things💻+;Don't+be+fool+and+lazy+🔥" alt="Typing Animation" />
+</p>
 
-  <br/>
+---
 
-  <img src="https://img.shields.io/badge/FULL--STACK%20DEVELOPER-00D68F?style=for-the-badge&logo=github&logoColor=white" alt="Full-Stack Developer" />
-  <img src="https://img.shields.io/badge/BASED%20IN-YOGYAKARTA-0D1117?style=for-the-badge&logo=googlemaps&logoColor=00D68F" alt="Based in Yogyakarta" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-00ADEF?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to Collaboration" />
+### 🧭 About Me
 
-</div>
+Hi! I'm **Ahmad Zamroni Trikarta**, a developer based in **Yogyakarta, Indonesia** 🇮🇩.  
+Currently passionate about **web development**, **system design**, and **software engineer**.  
+I enjoy transforming ideas into elegant, efficient, and scalable web applications.  
 
-🧭 About Me
+💬 *Apapun masalahmu, hemparkan sajadahmu.”  
 
-<div>
+---
 
-Turning Ideas Into Meaningful Digital Experiences.
+### 🧰 Languages and Tools
 
-I'm Ahmad Zamroni Trikarta, a developer based in Yogyakarta, Indonesia 🇮🇩.
+<p align="left">
+<a>
+<img align="left" alt="Figma" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
+</a>
+<a>
+<img alt="Canva" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" />
+</a>
+<a>
+<img alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
+</a>
+<a>
+<img alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
+</a>
+<a>
+<img alt="bootstrap" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
+</a>
+<a>
+<img alt="tailwindcss" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
+</a>
+<a>
+<img alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
+</a>
+<a>
+<img alt="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
+</a>
+<a>
+<img alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+</a>
+<a>
+<img alt="NodeJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
+</a>
+<a>
+<img alt="Express" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg" />
+</a>
+<a>
+<img alt="Postman" width="30px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" />
+</a>
+<a>
+<img alt="MongoDB" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" />
+</a>
+<a>
+<img alt="Firebase" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" />
+</a>
+<a>
+<img alt="Redux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" />
+</a>
+<a>
+<img alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+</a>
+<a>
+<img alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+</a>
+</p>
 
-I enjoy exploring technology, solving problems, and building digital products that combine thoughtful design with practical engineering.
+<h3 align="left">📲 My Sosial Media:</h3>
+<p align="left">
+<a href = "mailto:ahmadtrikarta%@gmail.com" target="blank"><img align="center" title="ahmadtrikarta5@gmail.com" src="https://img.icons8.com/fluent/48/000000/gmail.png" alt="ahmad-email" height="35" width="40"/></a>
+<a href="https://www.linkedin.com/in/ahmad-zamroni-trikarta-027511308/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ahmad-linkdin" height="30" width="40" /></a>
+<a href="https://www.instagram.com/_0ne_in_milli0n/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ahmad-ig" height="30" width="40" /></a>
+</p>
+<br />
 
-<br/>
+---
 
-</div>
-
-<div align="center"">
-
-<table>   <tr>     <td align="center" width="50%">       <h3>🌐</h3>       <b>Web Development</b>       <br/>       <sub>Building modern and responsive web experiences.</sub>     </td>     <td align="center" width="50%">       <h3>🏗️</h3>       <b>System Design</b>       <br/>       <sub>Designing efficient, maintainable, and scalable systems.</sub>     </td>   </tr>   <tr>     <td align="center" width="50%">       <h3>⚙️</h3>       <b>Software Engineering</b>       <br/>       <sub>Turning complex problems into practical solutions.</sub>     </td>     <td align="center" width="50%">       <h3>💡</h3>       <b>Continuous Learning</b>       <br/>       <sub>Exploring new technologies and improving every day.</sub>     </td>   </tr> </table>
-
-<br/>
-
-Driven by curiosity. Focused on growth. Passionate about building.
-
-<br/>
-
-</div>
-
-🧰 Tech Stack & Tools
-
-<div align="center">
-
-🎨 Design & Development
-
-<img src="https://skillicons.dev/icons?i=figma,canva,html,css,bootstrap,tailwind,js,ts&theme=dark" alt="Design and Development Technologies" />
-
-⚛️ Frameworks & Backend
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,redux&theme=dark" alt="Frameworks and Backend Technologies" />
-
-🗄️ Database & Development Tools
-
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,postman,git,github&theme=dark" alt="Database and Development Tools" />
-
-</div>
-
-<div align="center">
-
+<!-- GITHUB CONTRIBUTION & ACTIVITY -->
+<p align="center">
   <a href="https://gitshine.com/stats/zaaammmmm">
-    <img src="https://gitshine.com/card/zaaammmmm?layout=city&theme=night" width="100%" alt="GitHub 3D Contribution City" />
+    <img
+      src="https://gitshine.com/card/zaaammmmm?theme=dark"
+      alt="GitHub Contribution and Activity Stats"
+      width="100%"
+    />
   </a>
-
-<sub>Every contribution represents another step in the journey of building something meaningful.</sub>
-
-</div>
-
-📊 GitHub Statistics
-
-<div align="center">
-
-  <a href="https://gitshine.com/stats/zaaammmmm">
-    <img src="https://gitshine.com/card/zaaammmmm?theme=night" width="100%" alt="Ahmad's GitHub Statistics" />
-  </a>
-
-</div>
+</p>
 
 
-🌐 Connect With Me
+<!-- CLOSING GIF -->
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</p>
 
-<div align="center">
+<!-- CONNECT WITH ME -->
+<p align="center"><em>I’m all about vibing with new people, so if you wanna say hey, I’m totally down to meet ya!</em></p>
 
-Let's Connect & Collaborate.
-
-Always open to meeting new people, exchanging ideas, and creating something meaningful together.
-
-<br/>
-
-<a href="mailto:ahmadtrikarta5@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /> </a> <a href="https://www.linkedin.com/in/ahmad-zamroni-trikarta-027511308/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="https://www.instagram.com/_0ne_in_milli0n/"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /> </a> <a href="https://tiktok.com/@_zaaammm0"> <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /> </a> <a href="https://github.com/zaaammmmm"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </a> <a href="https://x.com/"> <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /> </a>
-
-<br/><br/>
-
-<!-- Replace with your actual personal website -->
-
-<a href="https://your-domain.com"> <img src="https://img.shields.io/badge/EXPLORE%20MY%20WEBSITE-00D68F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website" /> </a>
-
-</div>
-
-<div align="center">
-
-⚡ Build. Learn. Innovate. Repeat.
-
-<sub>© Ahmad Zamroni Trikarta · Keep creating, keep growing.</sub>
-
-<br/><br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
+<!-- SOCIAL & WEBSITE -->
+<p align="center">
+  <a href="https://github.com/zaaammmmm"><img alt="GitHub" src="https://img.shields.io/badge/github-%23000000.svg?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/ahmad-zamroni-trikarta-027511308"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:ahmadtrikarta5@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https:///"><img src="https://img.shields.io/badge/website-%230077B5.svg?&style=for-the-badge&logo=circle&logoColor=white"/></a>
+  <a href="https://instagram.com/_0ne_in_milli0n"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://tiktok.com/@_zaaammm0"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"/></a>
+  <a href="https://x.com/"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+</p>
